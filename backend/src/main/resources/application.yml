@@ -1,0 +1,48 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: iot-device-cloud
+  mvc:
+    async:
+      request-timeout: -1
+  datasource:
+    url: jdbc:h2:mem:iot;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate.jdbc.batch_size: 50
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+app:
+  # 默认用内置模拟器产生数据，零依赖即可演示。
+  # 接真实 MQTT broker 时：--spring.profiles.active=mqtt --app.simulator.enabled=false
+  simulator:
+    enabled: true
+    devices: 12
+    tick-ms: 2000
+  mqtt:
+    broker-url: tcp://localhost:1883
+    client-id: iot-cloud-demo
+    topic: devices/+/telemetry
+  cors:
+    allowed-origins: http://localhost:5173,http://127.0.0.1:5173
+  retention:
+    hours: 2

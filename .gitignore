@@ -1,0 +1,25 @@
+# Java / Maven
+target/
+*.log
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# runtime logs
+logs/
+
+# 仅本地：谈单 / 演示 / 内部材料，不公开
+docs/演示脚本.md
+docs/谈单要点.md
+docs/private/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
