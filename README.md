@@ -11,6 +11,23 @@
 
 ---
 
+## 接单说明 / Available for work
+
+10 年 Java 经验，主做 **IoT 设备接入 + 云端监控平台** 的端到端交付。这个仓库就是可运行的交付样本——双击 `start.bat` 即可验证，不需要装 Docker 或 broker。
+
+**可接的活**：设备接入网关（MQTT / Modbus RTU·TCP）· 设备监控大屏（Vue 3 + ECharts）· 告警规则与指令下发 · Java 长期远程驻场 · 从原型到上线
+
+**合作方式**：项目制或长期远程 · 可先做 2–3 周试点 · 远程（中国时区）
+
+**联系我**：
+- 邮箱：`kokorodo@sina.com`
+- 微信：`beautiful442020`
+- 也可以直接在本仓库开 Issue 留言，我会收到通知
+
+> English: Java backend engineer (10 yrs), specializing in IoT device-cloud platforms (MQTT / Modbus, Vue dashboards, Java long-term remote). This repo is a runnable sample of my work. Reach out via email or WeChat above — open an Issue here also works.
+
+---
+
 ## 它能演示什么
 
 | 能力 | 演示点 | 对应真实项目里的模块 |
