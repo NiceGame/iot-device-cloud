@@ -205,4 +205,17 @@ iot-device-cloud/
 - [ ] 规则配置化：测点级上下限 + 持续时长 + 静默期
 - [ ] 鉴权与多租户：JWT + 租户隔离 + 审计日志
 - [ ] Rust 边缘网关：Modbus RTU/TCP → MQTT，本地缓存断点续传
-- [ ] LangChain 增量：设备手册 RAG 问答 + 告警根因助手（对应后续定位 C）
+- [x] AI Agent 增量：设备巡检诊断工作流已在独立仓库 [`ai-agent-workflow`](https://github.com/NiceGame/ai-agent-workflow) 落地
+
+---
+
+## 相关仓库
+
+- [`modbus-mqtt-gateway`](https://github.com/NiceGame/modbus-mqtt-gateway) — 配置驱动的 Modbus TCP/RTU → MQTT 网关，内置 Modbus 模拟器和 MQTT broker
+- [`ai-agent-workflow`](https://github.com/NiceGame/ai-agent-workflow) — 通用 AI Agent 工作流引擎，可读取本平台的实时遥测做巡检诊断
+
+三个仓库可以串成一条完整链路：
+
+```
+Modbus 设备 → 网关 → MQTT / HTTP → AI Agent 诊断 → 巡检结论
+```
