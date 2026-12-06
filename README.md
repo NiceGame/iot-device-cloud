@@ -28,6 +28,20 @@
 
 ---
 
+## English
+
+**IoT Device Cloud** — a one-click runnable device-cloud demo built with Java 17, Spring Boot 3 and Vue 3.
+
+- MQTT ingestion with a built-in simulator (12 virtual devices) — no Docker, no external broker
+- Live telemetry, threshold alarms with de-duplication, command downlink with an ACK state machine
+- SSE push + Vue 3 / ECharts dark dashboard; H2 by default, JPA makes MySQL/PostgreSQL a config change
+- One-click start on Windows; architecture and design trade-offs are documented below
+
+**Available for**: IoT device-cloud platforms, MQTT/Modbus integration, Vue dashboards, alarm rules, Java long-term remote.
+**Contact**: `kokorodo@sina.com` · WeChat `beautiful442020` · or open an Issue here.
+
+---
+
 ## 真实项目案例（匿名）
 
 **鱼菜共生（Aquaponics）环境监控** — 现场传感器经 Modbus RTU/TCP 接入，云端做实时监测与阈值告警，并兼容「人工录入 + 自动采集」并存的工作方式。客户信息已匿名处理。
